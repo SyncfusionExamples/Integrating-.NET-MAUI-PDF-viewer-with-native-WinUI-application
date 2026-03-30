@@ -3,11 +3,11 @@ To create .NET MAUI PDFViewer in a native embedded WinUI application, you need t
 
 **Step 1:**
 
-Before creating a WinUI project, create a .NET MAUI class library project and delete the Platforms folder and the Class1.cs file from it. Then add the classes named **EmbeddedExtensions**, **EmbeddedPlatformApplication**, **EmbeddedWindowHandler**, and **EmbeddedWindowProvider** to the created .NET MAUI class library project. The required code for these classes are available [here](https://learn.microsoft.com/en-us/dotnet/maui/platform-integration/native-embedding?view=net-maui-8.0&pivots=devices-windows#create-extension-methods). 
+Before creating a WinUI project, create a .NET MAUI class library project and delete the Platforms folder and the Class1.cs file from it. Then add the classes named **EmbeddedExtensions**, **EmbeddedPlatformApplication**, **EmbeddedWindowHandler**, and **EmbeddedWindowProvider** to the created .NET MAUI class library project. The required code for these classes are available [here](https://learn.microsoft.com/en-us/dotnet/maui/platform-integration/native-embedding?view=net-maui-10.0&pivots=devices-windows#create-extension-methods). 
 
 **Step 2:**
 
-Next in the same solution, create a .NET MAUI single project. This project is used to register the handlers required to render the PDF viewer control. After including the project in the solution, follow the steps mentioned [here](https://learn.microsoft.com/en-us/dotnet/maui/platform-integration/native-embedding?view=net-maui-8.0&pivots=devices-windows#create-a-net-maui-single-project).
+Next in the same solution, create a .NET MAUI single project. This project is used to register the handlers required to render the PDF viewer control. After including the project in the solution, follow the steps mentioned [here](https://learn.microsoft.com/en-us/dotnet/maui/platform-integration/native-embedding?view=net-maui-10.0&pivots=devices-windows#create-a-net-maui-single-project).
 
 **Step 3:**
 
