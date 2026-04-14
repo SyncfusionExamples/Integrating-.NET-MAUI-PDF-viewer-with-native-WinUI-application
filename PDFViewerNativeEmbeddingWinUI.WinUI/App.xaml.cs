@@ -26,9 +26,9 @@ namespace PDFViewerNativeEmbeddingWinUI.WinUI
         protected override void OnLaunched(Microsoft.UI.Xaml.LaunchActivatedEventArgs args)
         {
             m_window = new MainWindow();
-            m_window.Activate();
+            m_window?.Activate();
         }
 
-        private Microsoft.UI.Xaml.Window m_window;
+        private Microsoft.UI.Xaml.Window? m_window;
     }
 }
